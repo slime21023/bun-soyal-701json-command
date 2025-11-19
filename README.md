@@ -1,4 +1,4 @@
-# SOYAL 701 JSON Command Library
+# [WIP] SOYAL 701 JSON Command Library
 
 🔐 A type-safe SOYAL 701Server JSON command library built with TypeScript and Bun.js.
 
