@@ -1,0 +1,42 @@
+{
+  "name": "bun-soyal-701json-command",
+  "version": "1.0.0",
+  "description": "SOYAL 701Server JSON Command Library for Bun.js - Type-safe access control system command library",
+  "main": "index.ts",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage",
+    "dev": "bun run examples/01-quick-start.ts",
+    "example:quick": "bun run examples/01-quick-start.ts",
+    "example:guest": "bun run examples/02-guest-management.ts",
+    "example:door": "bun run examples/03-door-control.ts",
+    "example:event": "bun run examples/04-event-logging.ts",
+    "example:advanced": "bun run examples/05-advanced-workflow.ts"
+  },
+  "keywords": [
+    "soyal",
+    "701server",
+    "access-control",
+    "door-control",
+    "json-command",
+    "tcp",
+    "bun"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "exports": {
+    ".": {
+      "import": "./index.ts",
+      "types": "./src/types.ts"
+    }
+  }
+}
